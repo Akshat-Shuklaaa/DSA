@@ -82,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0050-powx-n](https://github.com/Akshat-Shuklaaa/DSA/tree/master/0050-powx-n) |
 | [0070-climbing-stairs](https://github.com/Akshat-Shuklaaa/DSA/tree/master/0070-climbing-stairs) |
 | [0367-valid-perfect-square](https://github.com/Akshat-Shuklaaa/DSA/tree/master/0367-valid-perfect-square) |
 | [0836-rectangle-overlap](https://github.com/Akshat-Shuklaaa/DSA/tree/master/0836-rectangle-overlap) |
@@ -162,6 +163,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Recursion
 |  |
 | ------- |
+| [0050-powx-n](https://github.com/Akshat-Shuklaaa/DSA/tree/master/0050-powx-n) |
 | [0203-remove-linked-list-elements](https://github.com/Akshat-Shuklaaa/DSA/tree/master/0203-remove-linked-list-elements) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Akshat-Shuklaaa/DSA/tree/master/3483-unique-3-digit-even-numbers) |
 ## Memoization
