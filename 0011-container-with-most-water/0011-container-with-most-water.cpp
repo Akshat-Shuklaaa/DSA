@@ -5,7 +5,7 @@ public:
         int curr=0;
         int i = 0,j=height.size()-1;
         while(i<j){
-            curr = min(height[i],height[j])*abs(i-j);
+            curr = min(height[i],height[j])*(j-i);
             maxv = max(curr,maxv);
             if(height[j]>height[i])
             {
