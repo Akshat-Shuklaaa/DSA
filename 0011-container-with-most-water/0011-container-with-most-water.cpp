@@ -7,7 +7,7 @@ public:
         while(i<j){
             curr = min(height[i],height[j])*abs(i-j);
             maxv = max(curr,maxv);
-            if(min(height[i],height[j])==height[i])
+            if(height[j]>height[i])
             {
                 i++;
             }
