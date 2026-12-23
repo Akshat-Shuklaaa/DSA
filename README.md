@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Akshat-Shuklaaa/DSA/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0136-single-number](https://github.com/Akshat-Shuklaaa/DSA/tree/master/0136-single-number) |
 | [0169-majority-element](https://github.com/Akshat-Shuklaaa/DSA/tree/master/0169-majority-element) |
+| [0238-product-of-array-except-self](https://github.com/Akshat-Shuklaaa/DSA/tree/master/0238-product-of-array-except-self) |
 | [0414-third-maximum-number](https://github.com/Akshat-Shuklaaa/DSA/tree/master/0414-third-maximum-number) |
 | [0977-squares-of-a-sorted-array](https://github.com/Akshat-Shuklaaa/DSA/tree/master/0977-squares-of-a-sorted-array) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Akshat-Shuklaaa/DSA/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -186,6 +187,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Prefix Sum
 |  |
 | ------- |
+| [0238-product-of-array-except-self](https://github.com/Akshat-Shuklaaa/DSA/tree/master/0238-product-of-array-except-self) |
 | [3903-smallest-stable-index-i](https://github.com/Akshat-Shuklaaa/DSA/tree/master/3903-smallest-stable-index-i) |
 ## Backtracking
 |  |
