@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/Akshat-Shuklaaa/DSA/tree/master/0169-majority-element) |
 | [0238-product-of-array-except-self](https://github.com/Akshat-Shuklaaa/DSA/tree/master/0238-product-of-array-except-self) |
 | [0414-third-maximum-number](https://github.com/Akshat-Shuklaaa/DSA/tree/master/0414-third-maximum-number) |
+| [0704-binary-search](https://github.com/Akshat-Shuklaaa/DSA/tree/master/0704-binary-search) |
 | [0977-squares-of-a-sorted-array](https://github.com/Akshat-Shuklaaa/DSA/tree/master/0977-squares-of-a-sorted-array) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Akshat-Shuklaaa/DSA/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/Akshat-Shuklaaa/DSA/tree/master/1431-kids-with-the-greatest-number-of-candies) |
@@ -62,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/Akshat-Shuklaaa/DSA/tree/master/0074-search-a-2d-matrix) |
 | [0367-valid-perfect-square](https://github.com/Akshat-Shuklaaa/DSA/tree/master/0367-valid-perfect-square) |
+| [0704-binary-search](https://github.com/Akshat-Shuklaaa/DSA/tree/master/0704-binary-search) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Akshat-Shuklaaa/DSA/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 ## Matrix
 |  |
